@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-06T17:39:40.759332+00:00",
+  "generated_at": "2026-12-07T22:29:20.934845+00:00",
   "stocks": [
     {
-      "price": 358.41,
-      "sma200": 216.022865,
+      "price": 340.8,
+      "sma200": 217.275024,
       "weeks": 200,
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "symbol": "TSM",
       "name": "TSM",
       "source": "Alpha Vantage key 1",
-      "distance": 65.91299258992794
+      "distance": 56.85189844922074
     },
     {
-      "price": 138.81,
-      "sma200": 124.9062195,
+      "price": 130.87,
+      "sma200": 125.45477349999999,
       "weeks": 200,
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "symbol": "NVDA",
       "name": "NVIDIA",
       "source": "Alpha Vantage key 1",
-      "distance": 11.131375647791497
+      "distance": 4.316477045012568
     },
     {
       "price": 727.08,
