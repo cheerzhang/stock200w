@@ -1,195 +1,195 @@
 {
-  "generated_at": "2026-12-08T21:09:20.798110+00:00",
+  "generated_at": "2026-12-09T23:53:58.390780+00:00",
   "stocks": [
     {
-      "price": 340.8,
-      "sma200": 217.275024,
+      "price": 341.43,
+      "sma200": 217.278174,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "TSM",
       "name": "TSM",
       "source": "Alpha Vantage key 1",
-      "distance": 56.85189844922074
+      "distance": 57.13957537216785
     },
     {
-      "price": 130.87,
-      "sma200": 125.45477349999999,
+      "price": 132.82,
+      "sma200": 125.4645235,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "NVDA",
       "name": "NVIDIA",
       "source": "Alpha Vantage key 1",
-      "distance": 4.316477045012568
+      "distance": 5.8625946959420805
     },
     {
-      "price": 678.12,
-      "sma200": 257.4129295,
+      "price": 739.08,
+      "sma200": 257.71772949999996,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "MU",
       "name": "Micron Technology",
       "source": "Alpha Vantage key 1",
-      "distance": 163.43665072192883
+      "distance": 186.77887292965622
     },
     {
-      "price": 146.71,
-      "sma200": 95.38816000000001,
+      "price": 153.88,
+      "sma200": 95.42401,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "MRVL",
       "name": "Marvell Technology",
       "source": "Alpha Vantage key 1",
-      "distance": 53.80315544402994
+      "distance": 61.25920509942937
     },
     {
-      "price": 55.64,
-      "sma200": 42.780429999999996,
+      "price": 57.55,
+      "sma200": 42.78997999999999,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "INTC",
       "name": "Intel",
       "source": "Alpha Vantage key 1",
-      "distance": 30.0594687804681
+      "distance": 34.49410352610589
     },
     {
-      "price": 107.1,
-      "sma200": 68.703059,
+      "price": 108.51,
+      "sma200": 68.710109,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "GLW",
       "name": "Corning Inc.",
       "source": "Alpha Vantage key 1",
-      "distance": 55.88825528132597
+      "distance": 57.92436015492277
     },
     {
-      "price": 177.56,
-      "sma200": 86.4322,
+      "price": 188.41,
+      "sma200": 86.48645,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "PLTR",
       "name": "Palantir Technologies",
       "source": "Alpha Vantage key 1",
-      "distance": 105.43269753633484
+      "distance": 117.84915440511199
     },
     {
-      "price": 458.57,
-      "sma200": 409.97726900000004,
+      "price": 457.89,
+      "sma200": 409.973869,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "MSFT",
       "name": "Microsoft",
       "source": "Alpha Vantage key 1",
-      "distance": 11.852542732070326
+      "distance": 11.68760611911097
     },
     {
-      "price": 94.8,
-      "sma200": 149.1151855,
+      "price": 99.35,
+      "sma200": 149.1379355,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "ORCL",
       "name": "Oracle Corporation",
       "source": "Alpha Vantage key 1",
-      "distance": -36.4249860387291
+      "distance": -33.38381702353658
     },
     {
-      "price": 63.86,
-      "sma200": 68.54035,
+      "price": 61.57,
+      "sma200": 68.52890000000001,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "UBER",
       "name": "Uber",
       "source": "Alpha Vantage key 1",
-      "distance": -6.8286053397743185
+      "distance": -10.154693859087194
     },
     {
-      "price": 128.2,
-      "sma200": 141.91653846153847,
+      "price": 137.98,
+      "sma200": 142.2926923076923,
       "weeks": 26,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "SPCX",
       "name": "SPCX",
       "source": "Alpha Vantage key 1",
-      "distance": -9.665214928601063
+      "distance": -3.030860009568581
     },
     {
-      "price": 124.67,
-      "sma200": 152.41085454545453,
+      "price": 133.79,
+      "sma200": 152.8254,
       "weeks": 22,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "SKHY",
       "name": "SKHY",
       "source": "Alpha Vantage key 1",
-      "distance": -18.20136408800279
+      "distance": -12.455652005491235
     },
     {
-      "price": 428.69,
-      "sma200": 206.420625,
+      "price": 437.85,
+      "sma200": 206.46642500000002,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "source": "Alpha Vantage key 1",
-      "distance": 107.67789071465121
+      "distance": 112.06837867222235
     },
     {
-      "price": 287.75,
-      "sma200": 207.1883905,
+      "price": 282.54,
+      "sma200": 207.1623405,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "GOOGL",
       "name": "Alphabet Class A",
       "source": "Alpha Vantage key 1",
-      "distance": 38.883264311085995
+      "distance": 36.38579257121302
     },
     {
-      "price": 255.26,
-      "sma200": 194.45877499999997,
+      "price": 257.55,
+      "sma200": 194.470225,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "AMZN",
       "name": "Amazon",
       "source": "Alpha Vantage key 1",
-      "distance": 31.266897058258248
+      "distance": 32.43672649630555
     },
     {
-      "price": 368.12,
-      "sma200": 301.03895,
+      "price": 349.02,
+      "sma200": 300.94345,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "TSLA",
       "name": "Tesla",
       "source": "Alpha Vantage key 1",
-      "distance": 22.283179635060524
+      "distance": 15.975277082787475
     },
     {
-      "price": 650.6,
-      "sma200": 524.1594285,
+      "price": 651.17,
+      "sma200": 524.1622785000001,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "META",
       "name": "Meta Platforms",
       "source": "Alpha Vantage key 1",
-      "distance": 24.122540705189287
+      "distance": 24.230610768760208
     },
     {
-      "price": 93.71,
-      "sma200": 66.02827500000001,
+      "price": 100.11,
+      "sma200": 66.060275,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "NBIS",
       "name": "Nebius Group",
       "source": "Alpha Vantage key 1",
-      "distance": 41.92404693292377
+      "distance": 51.54342000544199
     },
     {
-      "price": 54.49,
-      "sma200": 32.31045,
+      "price": 58.06,
+      "sma200": 32.3283,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "symbol": "RKLB",
       "name": "Rocket Lab",
       "source": "Alpha Vantage key 1",
-      "distance": 68.6451287431775
+      "distance": 79.59496787644265
     },
     {
       "price": 358.54,
@@ -592,64 +592,64 @@
       "distance": -35.427584735070916
     },
     {
-      "price": 440.75,
-      "sma200": 423.93927499999995,
+      "price": 412.63,
+      "sma200": 428.22052499999995,
       "weeks": 200,
-      "updated": "2026-11-03",
+      "updated": "2026-12-09",
       "symbol": "ISRG",
       "name": "Intuitive Surgical",
       "source": "Alpha Vantage key 1",
-      "distance": 3.965361548537838
+      "distance": -3.640770138236593
     },
     {
-      "price": 34.74,
-      "sma200": 30.1780145,
+      "price": 34.18,
+      "sma200": 30.278163,
       "weeks": 200,
-      "updated": "2026-11-03",
+      "updated": "2026-12-09",
       "symbol": "KDP",
       "name": "Keurig Dr Pepper",
       "source": "Alpha Vantage key 1",
-      "distance": 15.116917317406697
+      "distance": 12.88663714506062
     },
     {
-      "price": 24.52,
-      "sma200": 27.548648,
+      "price": 24.63,
+      "sma200": 26.942131500000002,
       "weeks": 200,
-      "updated": "2026-11-03",
+      "updated": "2026-12-09",
       "symbol": "KHC",
       "name": "Kraft Heinz",
       "source": "Alpha Vantage key 1",
-      "distance": -10.99381719204514
+      "distance": -8.581843273981505
     },
     {
-      "price": 138.49,
-      "sma200": 92.57142449999999,
+      "price": 143.6,
+      "sma200": 94.984314,
       "weeks": 200,
-      "updated": "2026-11-06",
+      "updated": "2026-12-09",
       "symbol": "KLAC",
       "name": "KLA",
       "source": "Alpha Vantage key 1",
-      "distance": 49.60340164150765
+      "distance": 51.182857413698855
     },
     {
-      "price": 515.25,
-      "sma200": 428.78860249999997,
+      "price": 519.96,
+      "sma200": 432.722403,
       "weeks": 200,
-      "updated": "2026-11-06",
+      "updated": "2026-12-09",
       "symbol": "LIN",
       "name": "Linde",
       "source": "Alpha Vantage key 1",
-      "distance": 20.16410813997791
+      "distance": 20.160175760532574
     },
     {
-      "price": 235.88,
-      "sma200": 127.2153935,
+      "price": 191.72,
+      "sma200": 129.8129785,
       "weeks": 200,
-      "updated": "2026-11-11",
+      "updated": "2026-12-09",
       "symbol": "LRCX",
       "name": "Lam Research",
       "source": "Alpha Vantage key 1",
-      "distance": 85.41781266431407
+      "distance": 47.68939301396584
     },
     {
       "price": 429.18,
