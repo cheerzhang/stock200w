@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:53:49.050557+00:00",
+  "generated_at": "2026-12-14T00:30:56.239806+00:00",
   "stocks": [
     {
       "price": 330.97,
@@ -922,14 +922,14 @@
       "distance": 33.350835693142436
     },
     {
-      "price": 169.08,
-      "sma200": 182.31573250000002,
+      "price": 158.27,
+      "sma200": 181.6243805,
       "weeks": 200,
-      "updated": "2026-11-10",
+      "updated": "2026-12-11",
       "symbol": "TMUS",
       "name": "T-Mobile US",
       "source": "Alpha Vantage key 1",
-      "distance": -7.259786261177437
+      "distance": -12.85861536634394
     },
     {
       "price": 108.41,
@@ -952,24 +952,24 @@
       "distance": 21.627548119873307
     },
     {
-      "price": 300.52,
-      "sma200": 188.35494200000002,
+      "price": 275.85,
+      "sma200": 190.721764,
       "weeks": 200,
-      "updated": "2026-11-10",
+      "updated": "2026-12-11",
       "symbol": "TXN",
       "name": "Texas Instruments",
       "source": "Alpha Vantage key 1",
-      "distance": 59.54983543781929
+      "distance": 44.63477802145328
     },
     {
-      "price": 547.89,
-      "sma200": 428.39959999999996,
+      "price": 521.38,
+      "sma200": 432.79614999999995,
       "weeks": 200,
-      "updated": "2026-11-10",
+      "updated": "2026-12-11",
       "symbol": "VRTX",
       "name": "Vertex Pharmaceuticals",
       "source": "Alpha Vantage key 1",
-      "distance": 27.892276276635197
+      "distance": 20.46779990995762
     },
     {
       "price": 30.95,
