@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:07:03.195970+00:00",
+  "generated_at": "2026-12-16T19:17:49.514902+00:00",
   "stocks": [
     {
       "price": 317.41,
@@ -912,64 +912,64 @@
       "distance": -24.08868140440209
     },
     {
-      "price": 221.81,
-      "sma200": 166.3356655,
+      "price": 217.92,
+      "sma200": 166.925834,
       "weeks": 200,
-      "updated": "2026-12-07",
+      "updated": "2026-12-15",
       "symbol": "TER",
       "name": "Teradyne",
       "source": "Alpha Vantage key 1",
-      "distance": 33.350835693142436
+      "distance": 30.54899578935155
     },
     {
-      "price": 158.27,
-      "sma200": 181.6243805,
+      "price": 155.86,
+      "sma200": 181.70239,
       "weeks": 200,
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "symbol": "TMUS",
       "name": "T-Mobile US",
       "source": "Alpha Vantage key 1",
-      "distance": -12.85861536634394
+      "distance": -14.222372088776591
     },
     {
-      "price": 108.41,
-      "sma200": 136.549094,
+      "price": 99.74,
+      "sma200": 135.541441,
       "weeks": 200,
-      "updated": "2026-11-10",
+      "updated": "2026-12-15",
       "symbol": "TRI",
       "name": "Thomson Reuters",
       "source": "Alpha Vantage key 1",
-      "distance": -20.607309192399327
+      "distance": -26.413649387127293
     },
     {
-      "price": 224.64,
-      "sma200": 184.695,
+      "price": 207.68,
+      "sma200": 187.50330000000002,
       "weeks": 200,
-      "updated": "2026-11-10",
+      "updated": "2026-12-15",
       "symbol": "TTWO",
       "name": "Take-Two Interactive",
       "source": "Alpha Vantage key 1",
-      "distance": 21.627548119873307
+      "distance": 10.760717278042552
     },
     {
-      "price": 275.85,
-      "sma200": 190.721764,
+      "price": 259.04,
+      "sma200": 191.228153,
       "weeks": 200,
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "symbol": "TXN",
       "name": "Texas Instruments",
       "source": "Alpha Vantage key 1",
-      "distance": 44.63477802145328
+      "distance": 35.46122573280308
     },
     {
-      "price": 521.38,
-      "sma200": 432.79614999999995,
+      "price": 519.85,
+      "sma200": 433.9271,
       "weeks": 200,
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "symbol": "VRTX",
       "name": "Vertex Pharmaceuticals",
       "source": "Alpha Vantage key 1",
-      "distance": 20.46779990995762
+      "distance": 19.80122928482688
     },
     {
       "price": 30.95,
