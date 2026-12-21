@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:02:59.737609+00:00",
+  "generated_at": "2026-12-21T18:37:35.399008+00:00",
   "stocks": [
     {
       "price": 355.06,
@@ -722,64 +722,64 @@
       "distance": -38.88481968441479
     },
     {
-      "price": 58.46,
-      "sma200": 74.54423249999999,
+      "price": 61.53,
+      "sma200": 75.0362375,
       "weeks": 200,
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "symbol": "NFLX",
       "name": "Netflix",
       "source": "Alpha Vantage key 1",
-      "distance": -21.576763165413226
+      "distance": -17.999619850342306
     },
     {
-      "price": 251.76,
-      "sma200": 215.8730635,
+      "price": 273.59,
+      "sma200": 216.7112895,
       "weeks": 200,
-      "updated": "2026-11-19",
+      "updated": "2026-12-18",
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "source": "Alpha Vantage key 1",
-      "distance": 16.624091916868533
+      "distance": 26.246307071141306
     },
     {
-      "price": 175.89,
-      "sma200": 182.678963,
+      "price": 168.94,
+      "sma200": 182.39291799999998,
       "weeks": 200,
-      "updated": "2026-11-30",
+      "updated": "2026-12-18",
       "symbol": "ODFL",
       "name": "Old Dominion Freight Line",
       "source": "Alpha Vantage key 1",
-      "distance": -3.7163354162460527
+      "distance": -7.3757896674474965
     },
     {
-      "price": 94.6,
-      "sma200": 80.1888395,
+      "price": 86.23,
+      "sma200": 80.4891795,
       "weeks": 200,
-      "updated": "2026-11-30",
+      "updated": "2026-12-18",
       "symbol": "ORLY",
       "name": "O'Reilly Automotive",
       "source": "Alpha Vantage key 1",
-      "distance": 17.971528943251514
+      "distance": 7.132412748722317
     },
     {
-      "price": 461.91,
-      "sma200": 186.97639999999998,
+      "price": 487.45,
+      "sma200": 190.799925,
       "weeks": 200,
-      "updated": "2026-12-03",
+      "updated": "2026-12-18",
       "symbol": "PANW",
       "name": "Palo Alto Networks",
       "source": "Alpha Vantage key 1",
-      "distance": 147.04187266414374
+      "distance": 155.47703962671892
     },
     {
-      "price": 115.3,
-      "sma200": 113.741194,
+      "price": 109.81,
+      "sma200": 113.8405885,
       "weeks": 200,
-      "updated": "2026-12-03",
+      "updated": "2026-12-18",
       "symbol": "PAYX",
       "name": "Paychex",
       "source": "Alpha Vantage key 1",
-      "distance": 1.3704849977221212
+      "distance": -3.5405548698476674
     },
     {
       "price": 113.11,
