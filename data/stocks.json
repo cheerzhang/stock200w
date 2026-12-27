@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:31:12.366968+00:00",
+  "generated_at": "2026-12-27T15:52:27.956441+00:00",
   "stocks": [
     {
       "price": 348.11,
@@ -532,44 +532,44 @@
       "distance": 123.47183966276911
     },
     {
-      "price": 83.33,
-      "sma200": 76.427744,
+      "price": 79.63,
+      "sma200": 76.603942,
       "weeks": 200,
-      "updated": "2026-11-25",
+      "updated": "2026-12-24",
       "symbol": "GEHC",
       "name": "GE HealthCare",
       "source": "Alpha Vantage key 1",
-      "distance": 9.031086930944854
+      "distance": 3.950264073877552
     },
     {
-      "price": 176.74,
-      "sma200": 97.582048,
+      "price": 163.33,
+      "sma200": 98.8836745,
       "weeks": 200,
-      "updated": "2026-11-25",
+      "updated": "2026-12-24",
       "symbol": "GILD",
       "name": "Gilead Sciences",
       "source": "Alpha Vantage key 1",
-      "distance": 81.11937966294785
+      "distance": 65.17387812080145
     },
     {
-      "price": 270.98,
-      "sma200": 205.89105800000002,
+      "price": 289.2,
+      "sma200": 209.4091775,
       "weeks": 200,
-      "updated": "2026-11-25",
+      "updated": "2026-12-24",
       "symbol": "GOOG",
       "name": "Alphabet Class C",
       "source": "Alpha Vantage key 1",
-      "distance": 31.613292307235596
+      "distance": 38.102829805537056
     },
     {
-      "price": 225.1,
-      "sma200": 202.04154699999998,
+      "price": 234.48,
+      "sma200": 203.0351255,
       "weeks": 200,
-      "updated": "2026-11-25",
+      "updated": "2026-12-24",
       "symbol": "HON",
       "name": "Honeywell",
       "source": "Alpha Vantage key 1",
-      "distance": 11.412728392937922
+      "distance": 15.487406143426163
     },
     {
       "price": 672.04,
