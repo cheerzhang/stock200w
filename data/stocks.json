@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:52:27.956441+00:00",
+  "generated_at": "2026-12-28T19:45:28.028387+00:00",
   "stocks": [
     {
       "price": 348.11,
@@ -242,64 +242,64 @@
       "distance": -12.107394127183147
     },
     {
-      "price": 130.29,
-      "sma200": 96.893634,
+      "price": 126.73,
+      "sma200": 97.55537749999999,
       "weeks": 200,
-      "updated": "2026-12-02",
+      "updated": "2026-12-24",
       "symbol": "AEP",
       "name": "American Electric Power",
       "source": "Alpha Vantage key 1",
-      "distance": 34.46703836084832
+      "distance": 29.905704070490646
     },
     {
-      "price": 164.66,
-      "sma200": 256.6295,
+      "price": 172.0,
+      "sma200": 256.1271,
       "weeks": 200,
-      "updated": "2026-12-02",
+      "updated": "2026-12-24",
       "symbol": "ALNY",
       "name": "Alnylam Pharmaceuticals",
       "source": "Alpha Vantage key 1",
-      "distance": -35.83746217796473
+      "distance": -32.8458409906644
     },
     {
-      "price": 346.87,
-      "sma200": 231.602451,
+      "price": 297.52,
+      "sma200": 235.5290365,
       "weeks": 200,
-      "updated": "2026-11-23",
+      "updated": "2026-12-24",
       "symbol": "AMAT",
       "name": "Applied Materials",
       "source": "Alpha Vantage key 1",
-      "distance": 49.76957217089208
+      "distance": 26.31988158283829
     },
     {
-      "price": 449.04,
-      "sma200": 291.0819035,
+      "price": 476.44,
+      "sma200": 296.4796845,
       "weeks": 200,
-      "updated": "2026-11-23",
+      "updated": "2026-12-24",
       "symbol": "AMGN",
       "name": "Amgen",
       "source": "Alpha Vantage key 1",
-      "distance": 54.26585940269557
+      "distance": 60.699037710963275
     },
     {
-      "price": 228.5,
-      "sma200": 246.174925,
+      "price": 505.65,
+      "sma200": 262.572075,
       "weeks": 200,
-      "updated": "2026-10-30",
+      "updated": "2026-12-24",
       "symbol": "APP",
       "name": "AppLovin",
       "source": "Alpha Vantage key 1",
-      "distance": -7.179823452774481
+      "distance": 92.57569564471014
     },
     {
-      "price": 1496.3,
-      "sma200": 946.570904,
+      "price": 1344.54,
+      "sma200": 971.6403095000001,
       "weeks": 200,
-      "updated": "2026-11-04",
+      "updated": "2026-12-24",
       "symbol": "ASML",
       "name": "ASML Holding",
       "source": "Alpha Vantage key 1",
-      "distance": 58.07584975166318
+      "distance": 38.378367679279556
     },
     {
       "price": 325.48,
